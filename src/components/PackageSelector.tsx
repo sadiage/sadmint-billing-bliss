@@ -20,7 +20,7 @@ const packages: Package[] = [
   {
     id: "2h",
     duration: "2 Hours",
-    price: 15,
+    price: 10,
     speed: "5 Mbps",
     features: ["Basic Speed", "Single Device", "Standard Support"],
     color: "primary"
@@ -28,8 +28,8 @@ const packages: Package[] = [
   {
     id: "6h",
     duration: "6 Hours",
-    price: 35,
-    speed: "10 Mbps",
+    price: 20,
+    speed: "5 Mbps",
     popular: true,
     features: ["Enhanced Speed", "2 Devices", "Priority Support"],
     color: "secondary"
@@ -37,36 +37,52 @@ const packages: Package[] = [
   {
     id: "24h",
     duration: "24 Hours",
-    price: 70,
-    speed: "15 Mbps",
+    price: 35,
+    speed: "5 Mbps",
     recommended: true,
     features: ["High Speed", "3 Devices", "24/7 Support", "Speed Boost"],
     color: "accent"
   },
   {
-    id: "3d",
-    duration: "3 Days",
-    price: 180,
-    speed: "20 Mbps",
-    features: ["Ultra Speed", "5 Devices", "Premium Support", "Unlimited Data"],
+    id: "2d",
+    duration: "2 Days",
+    price: 55,
+    speed: "5 Mbps",
+    features: ["Extended Access", "Multiple Devices", "Premium Support"],
     color: "primary"
   },
   {
-    id: "7d",
-    duration: "7 Days",
-    price: 350,
-    speed: "25 Mbps",
-    popular: true,
-    features: ["Premium Speed", "Unlimited Devices", "VIP Support", "Gaming Mode"],
+    id: "3d",
+    duration: "3 Days",
+    price: 90,
+    speed: "5 Mbps",
+    features: ["Ultra Speed", "5 Devices", "Premium Support", "Unlimited Data"],
     color: "secondary"
   },
   {
-    id: "30d",
-    duration: "30 Days",
-    price: 1200,
-    speed: "50 Mbps",
-    features: ["Enterprise Speed", "Unlimited Everything", "Dedicated Support", "Business Priority"],
+    id: "7d",
+    duration: "Weekly",
+    price: 180,
+    speed: "5 Mbps",
+    popular: true,
+    features: ["Weekly Access", "Unlimited Devices", "VIP Support", "Gaming Mode"],
     color: "accent"
+  },
+  {
+    id: "14d",
+    duration: "2 Weeks",
+    price: 300,
+    speed: "5 Mbps",
+    features: ["Extended Weekly", "Premium Speed", "Priority Support", "Business Access"],
+    color: "primary"
+  },
+  {
+    id: "30d",
+    duration: "Monthly",
+    price: 700,
+    speed: "5 Mbps",
+    features: ["Monthly Access", "Unlimited Everything", "Dedicated Support", "Business Priority"],
+    color: "secondary"
   }
 ];
 
