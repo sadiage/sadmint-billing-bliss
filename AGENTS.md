@@ -1,0 +1,2 @@
+# Project architecture
+- Keep customer, billing, and payment records in Lovable Cloud with row-level access controls; let the private MikroTik initiate authenticated HTTPS polling so router management is never exposed to browsers or the public internet.
